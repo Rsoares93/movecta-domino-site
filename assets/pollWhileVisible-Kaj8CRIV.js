@@ -1,0 +1,1 @@
+function e(e,t,n=!0){let r=0,i=()=>{r=Date.now(),e()},a=setInterval(()=>{document.hidden||i()},t),o=()=>{!document.hidden&&Date.now()-r>=t&&i()};return document.addEventListener(`visibilitychange`,o),n?i():r=Date.now(),()=>{clearInterval(a),document.removeEventListener(`visibilitychange`,o)}}export{e as t};

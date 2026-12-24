@@ -1,0 +1,1 @@
+function e(e){if(!e||e.status!==`finished`&&e.status!==`wo`)return null;let t=e.winnerTeamId;if(!t&&Number.isFinite(e.score1)&&Number.isFinite(e.score2)&&e.score1!==e.score2&&(t=e.score1>e.score2?e.team1Id:e.team2Id),!t)return null;let n=t===e.team1Id?e.team1Name:t===e.team2Id?e.team2Name:void 0;return n?{teamId:t,name:n}:null}export{e as t};
